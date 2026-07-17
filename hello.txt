@@ -1,1 +1,3 @@
 hello
+this file is for testing git function in vs code
+
